@@ -1,0 +1,28 @@
+{
+  "name": "autoparts-devops",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "jest",
+    "lint": "echo 'Lint not configured yet'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boevaya1/autoparts-devops.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/boevaya1/autoparts-devops/issues"
+  },
+  "homepage": "https://github.com/boevaya1/autoparts-devops#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
